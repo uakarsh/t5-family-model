@@ -1,2 +1,11 @@
-# t5-family-model
-This repo is about me, learning the eco-system of T5 Models
+# T5 Family Models
+
+### Why this repo?
+
+### What are the concrete objectives of this repo?
+
+### Potential applications of the T5 model
+
+### Notes
+
+### Citations
